@@ -1,0 +1,5 @@
+name: digest
+version: 0.1.0
+author: @spacemany2k38
+description: Compute and verify cryptographic file checksums
+type: cli-tool
